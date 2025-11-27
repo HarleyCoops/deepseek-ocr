@@ -55,6 +55,12 @@
 - [2025/10/23]🚀🚀🚀 DeepSeek-OCR is now officially supported in upstream [vLLM](https://docs.vllm.ai/projects/recipes/en/latest/DeepSeek/DeepSeek-OCR.html#installing-vllm). Thanks to the [vLLM](https://github.com/vllm-project/vllm) team for their help.
 - [2025/10/20]🚀🚀🚀 We release DeepSeek-OCR, a model to investigate the role of vision encoders from an LLM-centric viewpoint.
 
+## Tutorials
+- **[Preprocessing Pipeline](tutorial/00_preprocessing.md)**: Converting raw JP2 archival images to JPG.
+- **[Setup Guide](tutorial/01_setup.md)**: Step-by-step installation using Conda or venv.
+- **[Running Inference](tutorial/02_inference.md)**: How to use vLLM and Transformers for inference.
+- **[Dictionary Extraction Pipeline](tutorial/03_dictionary_extraction.md)**: Replicating a dictionary OCR-to-Dataset workflow.
+
 ## Contents
 - [Install](#install)
 - [vLLM Inference](#vllm-inference)

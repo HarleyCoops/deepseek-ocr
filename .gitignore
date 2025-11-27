@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Environment Variables
+.env
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project Specific
+output/
+runs/
+data/
+datasets/
+temp_ocr_output/
+cegihalanguageth00dorsuoft_jp2/
+cegihalanguageth00dorsuoft_jpg/
+
+# DeepSeek-OCR
+DeepSeek-OCR-master/DeepSeek-OCR-vllm/runs/
+
